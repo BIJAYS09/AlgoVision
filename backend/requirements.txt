@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+websockets
+pydantic
+langchain
+langchain-openai
+langgraph
+openai
+chromadb
+psycopg2-binary
+python-dotenv
+httpx
+langchain_groq
